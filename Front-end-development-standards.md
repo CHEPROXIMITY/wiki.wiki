@@ -14,32 +14,33 @@
 ## Requirements
 
 - Browser support: [Evergreens](http://stackoverflow.com/a/19060334), IE 11+.
-- Git flow.
+- [Git flow](http://danielkummer.github.io/git-flow-cheatsheet).
 - Sentence-correct Git commit messages.
+- Review difs before committing.
 - Code and comments in International English.
 - Use latest [Barebones](https://github.com/jaydenseric/Barebones) boilerplate.
 - Document in readme.md:
   - Project
-  - Team
   - Setup
   - Building
   - Environments
   - Deployments
+  - Team
 - Use [`.editorconfig`](http://editorconfig.org).
 - All config possible in `package.json`.
 - NPM for dependencies and tools.
 - [NPM scripts](http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool), not Gulp.
 - [webpack](https://webpack.github.io).
 - `.gitignore` built files.
-- Sourcemaps.
+- JS and CSS sourcemaps.
 - Minify for production.
-- No global JS.
-- Vanilla JS (ES6 via [Babel](https://babeljs.io)).
-- [ESLint](http://eslint.org) with “[Standard](http://standardjs.com)” style.
-- [Live editor linting](https://atom.io/packages/linter-eslint).
+- [ESLint](http://eslint.org) with [Standard](http://standardjs.com) rules and [live editor linting](https://atom.io/packages/linter-eslint).
 - [JSDoc](http://usejsdoc.org).
-- No global CSS.
+- Vanilla JS (ES6 via [Babel](https://babeljs.io)).
+- No global JS.
+- [stylelint](http://stylelint.io) with [stylelint-config-standard](https://github.com/stylelint/stylelint-config-standard) rules and [live editor linting](https://atom.io/packages/linter-stylelint).
 - [PostCSS](https://github.com/postcss/postcss) with [CSSNext](http://cssnext.io).
+- No global CSS.
 - SVG always.
 - Retina everything.
 - 16px, 32px, 48px `favicon.ico` layers.
