@@ -13,7 +13,6 @@
 
 ## Requirements
 
-- Browser support: [Evergreens](http://stackoverflow.com/a/19060334), IE 11+.
 - [Git flow](http://danielkummer.github.io/git-flow-cheatsheet).
 - Sentence-correct Git commit messages.
 - Review difs before committing.
@@ -47,3 +46,4 @@
 - Optimize media assets.
 - Validate HTML.
 - [validate](https://chrome.google.com/webstore/detail/html5-outliner/afoibpobokebhgfnknfndkgemglggomo) the [Semantic HTML5 Document Outline](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
+- Browser support: [Evergreens](http://stackoverflow.com/a/19060334), IE 11+.
