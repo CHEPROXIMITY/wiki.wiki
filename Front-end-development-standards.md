@@ -40,10 +40,11 @@
 - [stylelint](http://stylelint.io) with [stylelint-config-standard](https://github.com/stylelint/stylelint-config-standard) rules and [live editor linting](https://atom.io/packages/linter-stylelint).
 - [PostCSS](https://github.com/postcss/postcss) with [CSSNext](http://cssnext.io).
 - No global CSS.
-- SVG always.
 - Retina everything.
+- SVG always.
+- Icons via [SVG symbols and external references](https://css-tricks.com/svg-use-with-external-reference-take-2).
 - 16px, 32px, 48px `favicon.ico` layers.
-- Optimize media assets.
+- Optimize raster and vector assets.
 - Validate HTML.
 - [validate](https://chrome.google.com/webstore/detail/html5-outliner/afoibpobokebhgfnknfndkgemglggomo) the [Semantic HTML5 Document Outline](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
 - Browser support: [Evergreens](http://stackoverflow.com/a/19060334), IE 11+.
