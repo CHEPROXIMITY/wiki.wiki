@@ -8,7 +8,7 @@
 - [Resolution independence](https://en.wikipedia.org/wiki/Resolution_independence).
 - Separate UI component definition and implementation.
 - Preference open source.
-- Unix-first dev environment, striving for cross-platform.
+- Unix-like first dev environment, striving for cross-platform.
 - Use current version or newer tools and dependencies.
 
 ## Requirements
