@@ -18,13 +18,24 @@
 - Review difs before committing.
 - Code and comments in International English.
 - Use latest [Barebones](https://github.com/jaydenseric/Barebones) boilerplate.
-- Document in readme.md:
+- Document in readme.md, using correct heading structure:
   - Project
+    - Job code
+    - Job title
+    - Job description
+    - Backend overview
+    - Barebones version
   - Setup
-  - Building
+    - System requirements
+    - Installation
+    - Building
+  - Browser support
   - Environments
   - Deployments
   - Team
+    - Role
+    - Full name
+    - Email link
 - Use [`.editorconfig`](http://editorconfig.org).
 - All config possible in `package.json`.
 - NPM for dependencies and tools.
