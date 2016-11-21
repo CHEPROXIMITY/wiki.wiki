@@ -26,17 +26,18 @@
     - Backend overview
     - Barebones version
   - Setup
-    - System requirements
-    - Installation
-    - Building
-  - Browser support
+    - Server
+    - Front end builds
+    - Editor
+  - Scripts
   - Environments
   - Deployments
+  - Browser support
   - Team
     - Role
     - Full name
     - Email link
-- Use [`.editorconfig`](http://editorconfig.org).
+- Use [`.editorconfig`](http://editorconfig.org). Atom users must install [this package](https://atom.io/packages/editorconfig).
 - All config possible in `package.json`.
 - NPM for dependencies and tools.
 - [NPM scripts](http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool), not Gulp.
@@ -44,17 +45,17 @@
 - `.gitignore` built files.
 - JS and CSS sourcemaps.
 - Minify for production.
-- [ESLint](http://eslint.org) with [Standard](http://standardjs.com) rules and [live editor linting](https://atom.io/packages/linter-eslint).
+- [ESLint](http://eslint.org) with [eslint-config-barebones](https://github.com/jaydenseric/eslint-config-barebones) rules and [live editor linting](https://atom.io/packages/linter-eslint).
 - [JSDoc](http://usejsdoc.org).
 - Vanilla JS (ES6 via [Babel](https://babeljs.io)).
 - No global JS.
-- [stylelint](http://stylelint.io) with [stylelint-config-standard](https://github.com/stylelint/stylelint-config-standard) rules and [live editor linting](https://atom.io/packages/linter-stylelint).
+- [stylelint](http://stylelint.io) with [stylelint-config-barebones](https://github.com/jaydenseric/stylelint-config-barebones) rules and [live editor linting](https://atom.io/packages/linter-stylelint).
 - [PostCSS](https://github.com/postcss/postcss) with [CSSNext](http://cssnext.io).
 - No global CSS.
 - Retina everything.
 - SVG always.
 - Icons via [SVG symbols and external references](https://css-tricks.com/svg-use-with-external-reference-take-2).
-- 16px, 32px, 48px `favicon.ico` layers.
+- 16px, 32px `favicon.ico` layers.
 - Optimize raster and vector assets.
 - Validate HTML.
 - [validate](https://chrome.google.com/webstore/detail/html5-outliner/afoibpobokebhgfnknfndkgemglggomo) the [Semantic HTML5 Document Outline](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
