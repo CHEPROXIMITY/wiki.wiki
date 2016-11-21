@@ -37,7 +37,7 @@
     - Role
     - Full name
     - Email link
-- Use [`.editorconfig`](http://editorconfig.org). Atom users must install [this package](https://atom.io/packages/editorconfig).
+- Use [`.editorconfig`](http://editorconfig.org). For Atom install [this package](https://atom.io/packages/editorconfig).
 - All config possible in `package.json`.
 - NPM for dependencies and tools.
 - [NPM scripts](http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool), not Gulp.
@@ -57,6 +57,6 @@
 - Icons via [SVG symbols and external references](https://css-tricks.com/svg-use-with-external-reference-take-2).
 - 16px, 32px `favicon.ico` layers.
 - Optimize raster and vector assets.
-- Validate HTML.
-- [validate](https://chrome.google.com/webstore/detail/html5-outliner/afoibpobokebhgfnknfndkgemglggomo) the [Semantic HTML5 Document Outline](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
+- [Validate](https://validator.w3.org) HTML.
+- [Validate](https://chrome.google.com/webstore/detail/html5-outliner/afoibpobokebhgfnknfndkgemglggomo) the [Semantic HTML5 Document Outline](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
 - Browser support: [Evergreens](http://stackoverflow.com/a/19060334), IE 11+.
