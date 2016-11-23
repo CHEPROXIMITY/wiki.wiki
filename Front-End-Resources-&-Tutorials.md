@@ -1,5 +1,3 @@
-# Tutorials & Resources
-
 ## 🤓 General
 
 - [Fetch API](https://davidwalsh.name/fetch)
