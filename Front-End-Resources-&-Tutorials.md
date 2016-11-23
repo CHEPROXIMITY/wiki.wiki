@@ -1,0 +1,34 @@
+# Tutorials & Resources
+
+## 🤓 General
+
+- [Fetch API](https://davidwalsh.name/fetch)
+- [Frontend Center](https://frontend.center/)
+- [Frontend Masters](https://frontendmasters.com/courses/)
+- [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
+- [HTML Entities Reference List](https://dev.w3.org/html5/html-author/charref)
+- [Can I Use](http://caniuse.com/)
+
+## 🦁 ES6
+
+- [ES6-Learning](https://github.com/ericdouglas/ES6-Learning)
+- [ES6 For Everyone](https://es6.io/)
+- [ES6 Features](https://github.com/lukehoban/es6features)
+
+## 🐺 Node.js
+
+- [Learn Code NodeJS](https://www.youtube.com/playlist?list=PLoYCgNOIyGAACzU6GliHJDp4kmOw3NFsh)
+
+## 🐳 React / Redux
+
+- [Intro to React](https://facebook.github.io/react/tutorial/tutorial.html)
+- [React for Everyone](https://www.youtube.com/watch?v=eOctQZ1EV0E&list=PLLnpHn493BHFfs3Uj5tvx17mXk4B4ws4p)
+- [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
+
+## 🌈 CSS
+
+- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+## 💩 Anti-jQuery
+
+- [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
