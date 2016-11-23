@@ -1,5 +1,3 @@
-# Atom setup guide
-
 ## Config
 
 - `Settings`, `Editor`, `Invisibles`. Tick `Show Indent Guide` and `Show Invisibles`.
