@@ -1,5 +1,3 @@
-# Trello guide
-
 ## Boards
 
 - CHE Proximity boards: [trello.com/cheproximity](https://trello.com/cheproximity).
