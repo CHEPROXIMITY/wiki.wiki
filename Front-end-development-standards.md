@@ -1,6 +1,6 @@
 # Front end development standards
 
-## Principles
+## 🤔 Principles
 
 - The same content for all visitors, no matter the device.
 - All content crawlable.
@@ -11,7 +11,7 @@
 - Unix-like first dev environment, striving for cross-platform.
 - Use current version or newer tools and dependencies.
 
-## Requirements
+## 📚 Requirements
 
 - [Git flow](http://danielkummer.github.io/git-flow-cheatsheet).
 - Sentence-correct Git commit messages.
