@@ -1,5 +1,3 @@
-# Front end development standards
-
 ## 🤔 Principles
 
 - The same content for all visitors, no matter the device.
