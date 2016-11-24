@@ -6,7 +6,6 @@
 - [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
 - [HTML Entities Reference List](https://dev.w3.org/html5/html-author/charref)
 - [Can I Use](http://caniuse.com/)
-- [CSS Reference](http://cssreference.io/)
 
 ## 🦁 ES6
 
@@ -26,6 +25,7 @@
 
 ## 🌈 CSS
 
+- [CSS Reference](http://cssreference.io/)
 - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ## 💩 Anti-jQuery
