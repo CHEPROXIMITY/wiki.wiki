@@ -6,6 +6,7 @@
 - [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
 - [HTML Entities Reference List](https://dev.w3.org/html5/html-author/charref)
 - [Can I Use](http://caniuse.com/)
+- [CSS Reference](http://cssreference.io/)
 
 ## 🦁 ES6
 
