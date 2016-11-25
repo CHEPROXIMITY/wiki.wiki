@@ -4,6 +4,12 @@
 
 ## Plugins
 
+To install all the universally recommended plugins, in Terminal run:
+
+```sh
+apm install file-icons nice-index pigments docblockr editorconfig linter-eslint linter-stylelint platformio-ide-terminal svgo highlight-selected
+```
+
 ### 💄 Looks
 
 - [file-icons](https://atom.io/packages/file-icons)
