@@ -1,10 +1,10 @@
 ## 🤓 General
 
-- [Fetch API](https://davidwalsh.name/fetch)
 - [Frontend Center](https://frontend.center/)
 - [Frontend Masters](https://frontendmasters.com/courses/)
 - [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
 - [HTML Entities Reference List](https://dev.w3.org/html5/html-author/charref)
+- [Fetch API](https://davidwalsh.name/fetch)
 - [Can I Use](http://caniuse.com/)
 - [Browserlist](http://browserl.ist/?q=%3E+1%25+in+AU)
 
