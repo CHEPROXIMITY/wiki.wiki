@@ -1,8 +1,8 @@
-## Image Optim
+### ImageOptim
 
 [ImageOptim](https://imageoptim.com/mac)
 
-## Image Alpha
+### ImageAlpha
 
 [ImageAlpha](https://pngmini.com/)
 
