@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+![](https://www.dropbox.com/s/i68ajx6rzgsgk6s/che.png?raw=1)
