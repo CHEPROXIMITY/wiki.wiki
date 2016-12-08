@@ -1,0 +1,2 @@
+- [HTML Screen Reader Compatibility](http://www.powermapper.com/tests/screen-readers/elements/)
+- [The Accessibility Hat Trick: Getting Abbreviations Right](http://alistapart.com/article/hattrick)
