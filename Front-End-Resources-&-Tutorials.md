@@ -15,6 +15,12 @@
 - [ES6 For Everyone](https://es6.io/)
 - [ES6 Features](https://github.com/lukehoban/es6features)
 
+## 🌈 CSS
+
+- [CSS Reference](http://cssreference.io/)
+- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Viewport Units|(https://web-design-weekly.com/2014/11/18/viewport-units-vw-vh-vmin-vmax/)
+
 ## 🐺 Node.js
 
 - [Learn Code NodeJS](https://www.youtube.com/playlist?list=PLoYCgNOIyGAACzU6GliHJDp4kmOw3NFsh)
@@ -25,11 +31,6 @@
 - [React for Everyone](https://www.youtube.com/watch?v=eOctQZ1EV0E&list=PLLnpHn493BHFfs3Uj5tvx17mXk4B4ws4p)
 - [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
 
-## 🌈 CSS
-
-- [CSS Reference](http://cssreference.io/)
-- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-- [Viewport Units|(https://web-design-weekly.com/2014/11/18/viewport-units-vw-vh-vmin-vmax/)
 
 ## 💩 Anti-jQuery
 
