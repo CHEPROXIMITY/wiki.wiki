@@ -1,5 +1,3 @@
-# VIM
-
 `vi vim.md`
 
 ## Command mode
