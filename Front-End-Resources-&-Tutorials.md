@@ -5,7 +5,6 @@
 - [FunFunFunction](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
 - [HTML Entities Reference List](https://dev.w3.org/html5/html-author/charref)
 - [Keycode Info](http://keycode.info/)
-- [ColorMe](https://colorme.io/)
 - [Guide to Detecting Anything](http://fortuito.us/diveintohtml5/everything.html)
 - [Fetch API](https://davidwalsh.name/fetch)
 - [Can I Use](http://caniuse.com/)
@@ -22,6 +21,7 @@
 - [CSS Reference](http://cssreference.io/)
 - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [Viewport Units](https://web-design-weekly.com/2014/11/18/viewport-units-vw-vh-vmin-vmax/)
+- [ColorMe](https://colorme.io/)
 
 ## 🤖 How to use Dev Tools
 
