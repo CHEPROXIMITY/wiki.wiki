@@ -23,6 +23,13 @@
 - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [Viewport Units](https://web-design-weekly.com/2014/11/18/viewport-units-vw-vh-vmin-vmax/)
 
+## 🤖 How to use Dev Tools
+
+* http://devtoolstips.com/
+* https://umaar.com/dev-tips/
+* https://hackernoon.com/twelve-fancy-chrome-devtools-tips-dc1e39d10d9d#.totliji9o
+* http://tutorialzine.com/2015/03/15-must-know-chrome-devtools-tips-tricks/
+
 ## 🐺 Node.js
 
 - [Learn Code NodeJS](https://www.youtube.com/playlist?list=PLoYCgNOIyGAACzU6GliHJDp4kmOw3NFsh)
