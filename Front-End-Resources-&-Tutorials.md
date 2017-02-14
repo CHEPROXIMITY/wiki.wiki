@@ -12,6 +12,7 @@
 
 ## 🦁 ES6
 
+- [ES6 Features](https://codetower.github.io/es6-features/)
 - [ES6-Learning](https://github.com/ericdouglas/ES6-Learning)
 - [ES6 For Everyone](https://es6.io/)
 - [ES6 Features](https://github.com/lukehoban/es6features)
