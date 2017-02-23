@@ -95,6 +95,18 @@ Moves some data to the beginning of the file, allowing the video to be played be
 # Parameter 2: Output width in pixels (e.g. "1280").
 # Example use: "./video4web.sh mov 1280".
 
+# ----------------- SCRIPT -------------------
+
+# Replace spaces with underscores in file name, ffmpeg don't like spaces
+for file in *\ *; do
+   mv "$file" "${file// /_}";
+ done
+
+# Replace all .mp4 extensions with .mov, in case you have input of .mov
+for file in *.mp4; do
+    mv "$file" "`basename "$file" .mp4`.mov"
+done
+
 for i in *.$1
 do
   # Generate cover image
