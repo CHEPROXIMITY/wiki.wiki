@@ -104,9 +104,9 @@ for file in *\ *; do
    mv "$file" "${file// /_}";
  done
 
-# Replace all .mp4 extensions with .mov, in case you have input of .mp4
+# Replace all .mp4 extensions with parameter 1, in case you have input of .mp4
 for file in *.mp4; do
-    mv "$file" "`basename "$file" .mp4`.mov"
+    mv "$file" "`basename "$file" .mp4`.$!"
 done
 
 for i in *.$1
