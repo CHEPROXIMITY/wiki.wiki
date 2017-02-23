@@ -80,8 +80,8 @@ Moves some data to the beginning of the file, allowing the video to be played be
 ## Bash script
 
 1. In a folder, make sure your master videos are named how you want your exports to be named. Once you run the script:
-1.1  Spaces in filename will be replaced with underscore _
-1.2  Input files with '.mp4' will be changed to '.mov' so it doesn't conflict with the output file
+   * Spaces in filename will be replaced with underscore _
+   * Input files with '.mp4' will be changed to '.mov' so it doesn't conflict with the output file
 2. Save the bash script below as `video4web.sh` in the folder.
 3. In Terminal, `cd` to the folder.
 4. Run `chmod +x video4web.sh`.
